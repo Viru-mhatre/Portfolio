@@ -1,0 +1,140 @@
+/* Main container with background image */
+.home {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  flex-wrap: wrap;
+  position: relative;
+  color: white;
+  overflow: hidden;
+}
+
+/* Optional dark overlay */
+.home::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.65); /* Slightly darker */
+  z-index: 0;
+}
+
+/* Foreground content wrapper */
+.overlay {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 50px;
+  width: 100%;
+  max-width: 1200px;
+  align-items: center;
+}
+
+/* Text section */
+.home-left {
+  flex: 1;
+  max-width: 600px;
+}
+
+.intro-text {
+  font-size: 18px;
+  color: #d0d0d0;
+  margin-bottom: 10px;
+}
+
+.typed-text {
+  font-weight: bold;
+  color: #ff4b2b;
+  font-size: 32px;
+}
+
+.bio {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+/* Icons section */
+.icons-container {
+  margin-top: 30px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.icon-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.icons {
+  font-size: 24px;
+  display: flex;
+  gap: 15px;
+}
+
+/* Social media icon links */
+.icons a {
+  color: white;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icons a:hover {
+  color: #ff4b2b;
+  transform: scale(1.2);
+}
+
+/* Image section */
+.home-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-img {
+  width: 280px;
+  max-width: 100%;
+  border-radius: 50% 50% 50% 50% / 30% 30% 70% 70%;
+  box-shadow: 0 15px 40px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 50px rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .overlay {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-left, .home-right {
+    max-width: 100%;
+  }
+
+  .typed-text {
+    font-size: 26px;
+  }
+
+  .icons-container {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .icons {
+    justify-content: center;
+  }
+}

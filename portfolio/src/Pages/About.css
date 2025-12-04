@@ -1,0 +1,148 @@
+/* .about-section {
+  padding: 60px 40px;
+  background-color: #ffffff;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #111;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.about-info {
+  background-color: #f5f5f5;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.about-info h3 {
+  color: #007f5f;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.about-info h4 {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.info-list li {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #333;
+}
+
+.info-list strong {
+  color: #007f5f;
+}
+
+.info-list a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.about-bio {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+} */
+
+
+
+.about-section {
+  padding: 20px 20px;
+  background-color: #0d1117;; /* Dark blue-black background */
+  max-width: 100%;
+  margin: 0 auto;
+  color: #fff;
+}
+
+.section-title {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 10px;
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-info {
+  background-color: rgba(255, 255, 255, 0.05); /* Transparent box */
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.about-info h3 {
+  color: #00f0ff; /* Tech blue */
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.about-info h4 {
+  font-style: italic;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.info-list li {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #eee;
+}
+
+.info-list strong {
+  color: #00f0ff;
+}
+
+.info-list a {
+  color: #1da1f2;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.info-list a:hover {
+  text-decoration: underline;
+  color: #00c0ff;
+}
+
+.about-bio {
+  font-size: 5px;
+  color: #ccc;
+  line-height: 1.7;
+  margin-top: 5px;
+}

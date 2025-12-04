@@ -1,0 +1,74 @@
+.skills-container {
+  background-color: #0d1117;
+  color: white;
+  padding: 20px 20px;
+  text-align: center;
+}
+
+.skills-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  /* color: #58a6ff; */
+  color: #fff;
+
+}
+
+.skills-subtitle {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.skill-card {
+  width: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #161b22;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+}
+
+/* Circular progress */
+.progress-circle {
+  --size: 90px;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: conic-gradient(#2ecc71 calc(var(--value) * 1%), #2e2e2e 0%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.percentage {
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.skill-icon {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.skill-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #e6edf3;
+}
